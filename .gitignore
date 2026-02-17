@@ -1,0 +1,26 @@
+venv/
+HR-VITON/venv/
+
+# datasets
+data/
+datasets/
+HR-VITON/data/
+kaggle/
+
+# models
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+eval_models/
+pretrained_models/
+
+# outputs
+output/
+results/
+
+# system
+__pycache__/
+*.pyc
+*.dll
+.idea/
